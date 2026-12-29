@@ -43,7 +43,7 @@
   "devDependencies": {
     "@types/mocha": "*",
     "@types/node": "*",
-    "cmake-js": "^8.0.0",
+    "cmake-js": "^9.0.0",
     "cross-spawn-cb": "^3.0.0",
     "nan": "2.30.0",
     "node-version-use": "*",

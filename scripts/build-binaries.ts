@@ -4,7 +4,7 @@ import path from 'path';
 import Queue from 'queue-cb';
 import url from 'url';
 
-import binaryFilename from '../dist/cjs/lib/binaryFilename.js';
+import binaryFilename from '../dist/cjs/lib/binary-filename.js';
 
 const __dirname = path.dirname(typeof __filename !== 'undefined' ? __filename : url.fileURLToPath(import.meta.url));
 const root = path.join(__dirname, '..');
@@ -38,7 +38,7 @@ function findBuilds() {
 
   for (const { abi, version } of ABIS) {
     for (const arch of archs) {
-      builds.push({ abi, version, arch, filename: binaryFilename(version, { arch: arch as NodeJS.Architecture }) });
+      builds.push({ abi, version, arch, filename: binaryFilename.default(version, { arch: arch as NodeJS.Architecture }) });
     }
   }
 

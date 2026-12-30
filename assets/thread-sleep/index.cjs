@@ -2,7 +2,7 @@ var path = require('path');
 
 var root = path.join(__dirname, '..', '..');
 var dist = path.join(root, 'dist', 'cjs')
-var binaryFilename = require(path.join(dist, 'lib', 'binaryFilename.js'));
+var binaryFilename = require(path.join(dist, 'lib', 'binary-filename.js'));
 
 // Prebuilt binaries ship in the package, beside this file
 var binDir = path.join(__dirname, 'bin');
